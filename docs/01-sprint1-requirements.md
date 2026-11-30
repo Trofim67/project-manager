@@ -15,7 +15,8 @@
 5. Динамика (график + таблица по месяцам).
 6. Целевой балл (калькулятор).
 
-<img width="832" height="543" alt="image" src="https://github.com/user-attachments/assets/fa097a6f-2a66-48d0-81b2-5b355f78f9ab" />
+<img width="1099" height="449" alt="image" src="https://github.com/user-attachments/assets/45c60932-724a-41f1-8989-a6eee3cbc785" />
+
 
 ## 4. Правила оценивания (согласованы командой)
 | Правило | Решение |
